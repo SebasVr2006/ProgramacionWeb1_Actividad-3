@@ -1,0 +1,82 @@
+html {
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100%;
+    max-width: 80%;
+    padding: 0 20%;
+    font-size: 1rem;
+    margin: 0;
+}
+
+header {
+    top: 0;
+}
+
+footer {
+    bottom: 0;
+}
+
+header, footer {
+    display: flex;
+    background-color: white;
+    padding: 1.5vh;
+    position: fixed;
+    left: 0;
+    right: 0;
+    justify-content: center;
+    border: 0.1vh solid black;
+}
+
+.imagen-receta {
+    display: block;
+    margin: auto;
+    width: 80%;
+    height: 25vh;
+    border: 0.1vh solid black;
+}
+
+main {
+    padding-top: 3vh;
+    padding-bottom: 8vh;
+}
+
+.receta-card {
+    border: 0.1vh solid black;
+    border-radius: 5vh 0;
+    padding: 0 5vh;
+    margin: 4vh 0;
+}
+
+.login-container {
+    padding: 2vh 2vh;
+    border: 0.1vh solid black;
+    margin: 4vh 0;
+}
+
+.campo {
+    display: grid;
+    grid-template-columns: 20% 80%;
+    margin: 2vh 0;
+}
+
+.campo input { 
+    width: 50%;
+}
+
+.botones {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.enviar {
+    padding: 1vh 7vh;
+    margin: 0 5vh;
+    border-radius: 0.5vh;
+    background-color: rgb(147, 168, 251);
+}
+
+.cancelar {
+    padding: 1vh 7vh;
+    border-radius: 0.5vh;
+    background-color: rgb(255, 144, 144);
+}
